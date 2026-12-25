@@ -1,136 +1,109 @@
-<div align="center">
+![Ameer-e-Milat Traders — Business Management System](assets/project-banner.png)
 
 # Ameer-e-Milat Traders
 
-### Business Management System
+A full-stack business management application for agricultural and livestock supply businesses. It brings inventory, sales, purchases, customer accounts and financial reporting into one workspace, reducing the need for manual bookkeeping.
 
-*Your trust, our resolve.*
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
 
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+**Status:** Local release verified · Production deployment planned
 
-![Status](https://img.shields.io/badge/Development-Locally_Verified-087C57)
-![PWA](https://img.shields.io/badge/Application-PWA-673AB7)
-![Deployment](https://img.shields.io/badge/Deployment-Planned-orange)
+## Application preview
 
-A secure, full-stack business management solution
-for agricultural and livestock supply businesses.
+The following screenshots show the actual application running locally with test data. They do not represent real business performance.
 
-</div>
+### Dashboard
 
----
+![Business dashboard](assets/02-dashboard.png)
 
-## Overview
+### Inventory and stock management
 
-Ameer-e-Milat Traders is a business management platform
-developed to simplify inventory, trading, accounting,
-financial reporting, and daily business operations.
+![Inventory management](assets/04-inventory.png)
 
-The system replaces traditional manual bookkeeping
-with centralized digital record management.
+### Sales and billing
 
-## Key Features
+![Sales management](assets/05-sales.png)
 
-| Business Operations | Financial Management |
-|---|---|
-| Product and inventory management | FIFO inventory costing |
-| Sales and purchases | Double-entry bookkeeping |
-| Sales and purchase returns | Customer and supplier ledgers |
-| Customer and supplier management | Financial analytics |
-| Bilingual invoices | Cashbook and expenses |
-| Receipt image sharing | Monthly financial periods |
+![Sales invoice](assets/12-sales-invoice.png)
 
-## Technical Capabilities
+### Financial reporting
 
-- Modular full-stack architecture
-- Secure authentication and role-based access control
-- Responsive and installable Progressive Web Application
-- Protected offline functionality and synchronization
-- Automated accounting and inventory calculations
-- Audit logging and data validation
-- Encrypted database backup and recovery
+![Financial analytics](assets/09-analytics.png)
 
-## Technology Stack
+[View the complete application gallery →](assets/README.md)
+
+## What the system does
+
+| Business operations | Accounting and reporting |
+| --- | --- |
+| Product catalogue and batch-based stock management | FIFO inventory costing |
+| Sales, purchases and returns | Double-entry bookkeeping |
+| Customer and supplier management | Customer and supplier ledgers |
+| Bilingual invoices and receipt image sharing | Cashbook, payments and expenses |
+| Stock adjustments and transaction history | Financial periods, dashboards and reports |
+
+## Engineering approach
+
+- Modular frontend and backend with a REST API and relational database.
+- Responsive, installable Progressive Web App (PWA), with protected offline workflows and synchronization for supported operations.
+- Authentication, role-based access control, validation and audit logging.
+- Automated inventory and accounting calculations.
+- Encrypted database backup and recovery workflow.
+
+## Technology stack
 
 | Layer | Technologies |
-|---|---|
-| Frontend | React, TypeScript, Vite |
-| UI Styling | Tailwind CSS |
-| Backend | NestJS, Node.js |
-| Communication | REST API |
-| Database | MySQL |
-| ORM | Prisma |
-| State Management | Zustand, TanStack Query |
+| --- | --- |
+| Frontend | React, TypeScript, Vite, Tailwind CSS |
+| Navigation and state | React Router, Zustand, TanStack Query |
+| Backend | Node.js, NestJS, REST API |
+| Data | MySQL, Prisma ORM |
+| Application delivery | PWA, service worker |
 | Testing | Jest, Node.js Test Runner |
-| Version Control | Git |
+| Development | Git, GitHub, VS Code |
 
-## System Architecture
+## Architecture
 
 ```mermaid
-flowchart TD
-    A[Business Users] --> B[React Frontend]
-    B --> C[NestJS REST API]
-    C --> D[Business Logic]
-    D --> E[Prisma ORM]
-    E --> F[(MySQL Database)]
-    B --> G[Protected Offline Workspace]
-    F --> H[Encrypted Backup and Recovery]
+flowchart LR
+    U[Business users] --> F[React PWA]
+    F <--> O[Protected offline workspace]
+    F <--> A[NestJS REST API]
+    A --> B[Business logic]
+    B --> P[Prisma ORM]
+    P <--> D[(MySQL)]
+    D --> E[Encrypted backup and recovery]
 ```
 
-## Quality Engineering
+## Verification and release
 
-| Verification | Local Results |
-|---|---:|
-| Backend Unit Tests | 233 passed |
-| End-to-End Tests | 37 passed |
-| Additional Automated Tests | 23 passed |
-| Total Listed Automated Tests | 293 passed |
-| Database Tables | 58 |
-| Database Migrations | 7 |
-| Release Files Verified | 240 |
+The local development and release workflow included automated tests, functional checks, database migration checks and backup recovery rehearsals.
 
-Additional frontend regression tests, local security
-checks, performance verification, and database recovery
-rehearsals were successfully completed.
+| Local release evidence | Result |
+| --- | --- |
+| Reported backend unit tests | 233 passed |
+| Reported end-to-end tests | 37 passed |
+| Reported additional automated tests | 23 passed |
+| Reported database tables | 58 |
+| Database migrations | 7 |
+| Packaged release files verified byte-for-byte | 240 |
+| Release integrity | SHA-256 checksum generated |
 
-## Application Gallery
+Test counts are the recorded local results from the earlier project documentation, not a new independent test run. Overdue-payment and offline-synchronization alerts are not enabled in this release. Production deployment, server-side security and performance checks, scheduled backups, physical-device testing and live business acceptance are still pending. The public showcase is not a downloadable application release.
 
-Selected application screenshots will be added
-after privacy review.
+## Repository scope
 
-## Project Status
-
-- Local development completed
-- Local regression and security testing completed
-- Source release verified
-- Production deployment planned
-
-Production security, performance, and live acceptance
-remain subject to server-side verification.
-
-## Repository Notice
-
-This repository is a public project showcase.
-
-Proprietary source code, private configuration,
-business records, credentials, and backup files
-are not publicly distributed.
+This repository is a documentation and visual showcase. Proprietary application source code, private configuration, credentials, customer records and database backups are not distributed here.
 
 ## Developer
 
-**Rana Muhammad Ali**
+**Rana Muhammad Ali** — Software Engineering student and full-stack developer.
 
-Software Engineering Student | Full-Stack Development
-
-[GitHub Profile](https://github.com/ranamuhammadali378-sys)
+[GitHub](https://github.com/ranamuhammadali378-sys) · [LinkedIn](https://www.linkedin.com/in/rana-muhammad-ali/) · [Portfolio](https://rana-ali-portfolio.vercel.app/)
 
 ---
-
-<div align="center">
-
-Designed & Developed by Rana M Ali
-
-</div>
+*Your trust, our resolve.*
